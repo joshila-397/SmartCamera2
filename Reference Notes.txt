@@ -1,0 +1,3 @@
+Github: https://github.com/joshila-397/SmartCamera2
+Streamlit: https://smartcamera2-j5hnfqtzqrjyxs3thgqeut.streamlit.app/
+LinkedIn Post: https://lnkd.in/p/dPtDNzrX
